@@ -1,0 +1,8 @@
+node_modules/
+outputs/
+scripts/
+*.xlsx
+!assets/downloads/*.xlsx
+dist/
+.DS_Store
+Thumbs.db

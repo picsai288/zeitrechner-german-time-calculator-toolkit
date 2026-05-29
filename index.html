@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zeitrechner.app - Zeit, Arbeitszeit und Pausen berechnen</title>
+    <meta name="description" content="Kostenloser Zeitrechner für Zeitspannen, Arbeitszeit mit Pause, Dezimalstunden, Zeiten addieren und Wochenarbeitszeit. Schnell, mobil und ohne Anmeldung.">
+    <link rel="canonical" href="https://zeitrechner.app/">
+    <link rel="icon" href="assets/brand-mark.svg">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Zeitrechner.app - Zeit, Arbeitszeit und Pausen berechnen">
+    <meta property="og:description" content="Kostenloser Zeitrechner für Zeitspannen, Arbeitszeit mit Pause, Dezimalstunden und Wochenarbeitszeit. Ohne Anmeldung.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zeitrechner.app/">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:site_name" content="Zeitrechner.app">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Zeitrechner.app - Zeit berechnen">
+    <meta name="twitter:description" content="Kostenloser Online-Zeitrechner für Arbeitszeit, Pausen, Dezimalstunden und mehr.">
+
+    <!-- WebApplication Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Zeitrechner.app",
+        "url": "https://zeitrechner.app/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "de-DE",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "description": "Kostenloser Zeitrechner für Zeitspannen, Arbeitszeit mit Pause, Dezimalstunden und Wochenarbeitszeit."
+      }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wie berechnet man eine Zeitspanne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Startdatum und Startzeit sowie Enddatum und Endzeit eintragen. Der Rechner zeigt die Differenz in Stunden, Minuten und Dezimalstunden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann ich Arbeitszeit mit Pause berechnen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Im Tab Arbeitszeit geben Sie Beginn, Ende und Pause ein. Das Ergebnis ist die Netto-Arbeitszeit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was sind Dezimalstunden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dezimalstunden schreiben Minuten als Dezimalwert. 8 Stunden 30 Minuten entsprechen 8,5 Stunden. Dieses Format wird für Lohnabrechnung, Stundenzettel und Rechnungen verwendet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist der Unterschied zwischen Brutto- und Netto-Arbeitszeit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Brutto-Arbeitszeit ist die gesamte Zeitspanne von Arbeitsbeginn bis Arbeitsende. Die Netto-Arbeitszeit ergibt sich nach Abzug der Pausenzeit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie funktioniert die automatische Pausenregel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der Rechner kann die deutsche Mindestpause als Rechenhilfe vorschlagen: Bei mehr als 6 Stunden Arbeit werden 30 Minuten, bei mehr als 9 Stunden werden 45 Minuten Pause angesetzt. Dies entspricht den Richtwerten des Arbeitszeitgesetzes (§ 4 ArbZG), ersetzt aber keine Rechtsberatung."
+            }
+          }
+        ]
+      }
+    </script>
+        <script src="/assets/analytics.js" defer></script>
+  </head>
+  <body data-default-tab="span">
+    <header class="site-header">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a class="brand" href="/">
+          <img src="assets/brand-mark.svg" alt="">
+          <span>Zeitrechner.app</span>
+        </a>
+        <button class="nav-toggle" aria-label="Menü öffnen" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="nav-links">
+          <a href="/arbeitszeitrechner/">Arbeitszeit</a>
+          <a href="/stundenrechner/">Stunden</a>
+          <a href="/dezimalstunden-rechner/">Dezimalstunden</a>
+          <a href="/wochenarbeitszeit-rechner/">Woche</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <p class="eyebrow">Kostenloser Zeitrechner</p>
+            <h1>Zeit, Arbeitszeit und Pausen schnell berechnen</h1>
+            <p class="hero-copy">Ein Zeitrechner ist ein Online-Werkzeug, mit dem Sie Zeitspannen, Arbeitszeiten mit Pause, Dezimalstunden und addierte Zeiten direkt im Browser berechnen. Ohne Anmeldung, mit kopierbarem Ergebnis und mobil optimiert.</p>
+          </div>
+          <aside class="quick-stats" aria-label="Werkzeugumfang">
+            <div><strong>5 Rechner</strong><span>Zeitspanne, Arbeit, Addition, Dezimal, Woche</span></div>
+            <div><strong>0 Login</strong><span>Alle Berechnungen laufen lokal im Browser</span></div>
+            <div><strong>DE Fokus</strong><span>Arbeitszeit und Pausen für deutsche Suchintention</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="tool-band" aria-label="Zeitrechner">
+        <div class="tool-app" data-tool-app></div>
+      </section>
+
+      <section class="content-band">
+        <div class="content">
+          <section class="split">
+            <div>
+              <h2>Was kann der Zeitrechner?</h2>
+              <p>Der Rechner deckt die wichtigsten Alltagssituationen ab: Uhrzeiten voneinander abziehen, Arbeitszeit nach Pause berechnen, mehrere Zeiten addieren und Stunden in Dezimalstunden umwandeln.</p>
+              <p>Die Ergebnisse werden als Stunden und Minuten, Minutenwert und Dezimalstunden ausgegeben. Das ist praktisch für Stundenzettel, Lohnabrechnung, Rechnungen und Projektzeiten.</p>
+            </div>
+            <div>
+              <h2>Für wen ist das gedacht?</h2>
+              <ul class="feature-list">
+                <li>Angestellte, die Arbeitszeit und Feierabend prüfen möchten.</li>
+                <li>Selbstständige, die Zeiten für Rechnungen erfassen.</li>
+                <li>Kleine Teams, die Wochenarbeitszeit schnell zusammenrechnen.</li>
+                <li>Schüler, Studierende und alle, die Zeitspannen berechnen.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section>
+            <h2>Dezimalstunden Umrechnungstabelle</h2>
+            <p>Dezimalstunden sind eine Darstellungsform, bei der Minuten als Bruchteile einer Stunde angegeben werden. Die folgende Tabelle zeigt die häufigsten Umrechnungen:</p>
+            <table class="data-table">
+              <thead><tr><th>Stunden:Minuten</th><th>Dezimalstunden</th><th>Minuten</th></tr></thead>
+              <tbody>
+                <tr><td>0:15</td><td>0,25</td><td>15</td></tr>
+                <tr><td>0:30</td><td>0,50</td><td>30</td></tr>
+                <tr><td>0:45</td><td>0,75</td><td>45</td></tr>
+                <tr><td>1:00</td><td>1,00</td><td>60</td></tr>
+                <tr><td>7:30</td><td>7,50</td><td>450</td></tr>
+                <tr><td>7:48</td><td>7,80</td><td>468</td></tr>
+                <tr><td>8:00</td><td>8,00</td><td>480</td></tr>
+                <tr><td>8:30</td><td>8,50</td><td>510</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section>
+            <h2>Pausenregelung in Deutschland</h2>
+            <p>Das Arbeitszeitgesetz (§ 4 ArbZG) sieht folgende Mindestpausen vor:</p>
+            <table class="data-table">
+              <thead><tr><th>Arbeitszeit</th><th>Mindestpause</th></tr></thead>
+              <tbody>
+                <tr><td>Bis 6 Stunden</td><td>Keine Pflichtpause</td></tr>
+                <tr><td>Über 6 bis 9 Stunden</td><td>30 Minuten</td></tr>
+                <tr><td>Über 9 Stunden</td><td>45 Minuten</td></tr>
+              </tbody>
+            </table>
+            <p>Der Arbeitszeitrechner kann die deutsche Mindestpause als Rechenhilfe vorschlagen. Dies ersetzt keine Rechtsberatung.</p>
+          </section>
+
+          <section>
+            <h2>Häufige Fragen</h2>
+            <ul class="faq-list">
+              <li><strong>Wie berechnet man eine Zeitspanne?</strong><br>Startdatum und Startzeit sowie Enddatum und Endzeit eintragen. Der Rechner zeigt die Differenz in Stunden, Minuten und Dezimalstunden.</li>
+              <li><strong>Kann ich Arbeitszeit mit Pause berechnen?</strong><br>Ja. Im Tab Arbeitszeit geben Sie Beginn, Ende und Pause ein. Das Ergebnis ist die Netto-Arbeitszeit.</li>
+              <li><strong>Was sind Dezimalstunden?</strong><br>Dezimalstunden schreiben Minuten als Dezimalwert. 8 Stunden 30 Minuten entsprechen 8,5 Stunden. Dieses Format wird häufig für Lohnabrechnung und Rechnungen verwendet.</li>
+              <li><strong>Was ist der Unterschied zwischen Brutto- und Netto-Arbeitszeit?</strong><br>Die Brutto-Arbeitszeit ist die gesamte Zeitspanne von Arbeitsbeginn bis Arbeitsende. Die Netto-Arbeitszeit ergibt sich nach Abzug der Pausenzeit.</li>
+              <li><strong>Wie funktioniert die automatische Pausenregel?</strong><br>Der Rechner kann die deutsche Mindestpause vorschlagen: Bei Über 6 Stunden Arbeit 30 Minuten, bei Über 9 Stunden 45 Minuten (§ 4 ArbZG).</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>Weitere Rechner</h2>
+            <div class="related">
+              <a href="/arbeitszeitrechner/">Arbeitszeitrechner</a>
+              <a href="/stundenrechner/">Stundenrechner</a>
+              <a href="/zeitrechner-von-bis/">Zeitrechner von bis</a>
+              <a href="/zeitrechner-mit-pause/">Zeitrechner mit Pause</a>
+              <a href="/zeitrechner-tage/">Zeitrechner Tage</a>
+              <a href="/zeitrechner-datum/">Zeitrechner Datum</a>
+              <a href="/zeitrechner-excel/">Zeitrechner Excel</a>
+              <a href="/zeitrechner-tabelle/">Zeitrechner Tabelle</a>
+              <a href="/industriezeit-rechner/">Industriezeit Rechner</a>
+              <a href="/ueberstunden-rechner/">Überstunden Rechner</a>
+              <a href="/zeiten-addieren/">Zeiten addieren</a>
+              <a href="/stunden-minuten-rechner/">Stunden Minuten Rechner</a>
+              <a href="/wochenarbeitszeit-rechner/">Wochenarbeitszeit Rechner</a>
+              <a href="/stundenzettel-vorlage/">Stundenzettel Vorlage</a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© Zeitrechner.app</span>
+        <span><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></span>
+      </div>
+    </footer>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
