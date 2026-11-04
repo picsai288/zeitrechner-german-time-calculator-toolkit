@@ -45,7 +45,7 @@ The site is fast, mobile-friendly, and requires no signup.
 - [Sitemap](https://zeitrechner.app/sitemap.xml)
 - [Robots.txt](https://zeitrechner.app/robots.txt)
 
-The sitemap covers the main calculator pages and long-tail pages for German search intent, including work-hour calculators, time-span calculators, date calculators, decimal-hour calculators, and timesheet templates.
+The sitemap covers the main calculator pages and long-tail pages for German search intent, including work-hour [calculators](https://kecalculator.com/), time-span calculators, date calculators, decimal-hour calculators, and timesheet templates.
 
 ## Tech Stack
 
